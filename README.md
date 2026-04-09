@@ -28,9 +28,15 @@ pip install -r requirements.txt
 ## 💻 Local Usage
 To run the Streamlit application locally:
 ```bash
+pip install -r requirements.txt
 streamlit run app.py
 ```
 Then open your browser to `http://localhost:8501`.
+
+## 📦 Model Weights
+The app requires the trained file `funie_git/PyTorch/models/funie_generator.pth`.
+- This file is included in the repository and is safe for GitHub because it is under 100 MB.
+- If the app cannot load it, you will see a warning and no valid enhanced output.
 
 ## 🚢 Deployment
 
