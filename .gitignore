@@ -2,8 +2,6 @@
 EUVP/
 EUVP.zip
 *.pth
-!funie_git/PyTorch/models/funie_generator.pth
-!unet_underwater.pth
 
 # Byte-compiled / optimized / DLL files
 __pycache__/
